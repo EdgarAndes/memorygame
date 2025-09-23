@@ -1,0 +1,15 @@
+.container{
+  width: 600px;
+  border: 1px solid #00ff00;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 10px;
+  justify-content: center;
+}
+
+.card{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid #ff0000;
+}
