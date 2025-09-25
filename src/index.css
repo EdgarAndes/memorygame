@@ -37,6 +37,7 @@ body{
   display: flex;
   justify-content: center;
   align-items: center;
+  background-color: #3E1E68;
 }
 
-h1{text-align: center;}
+h1{text-align: center; color: #F0F0F0;}
